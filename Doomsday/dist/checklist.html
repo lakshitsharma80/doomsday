@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#365b37">
+  <title>Doomsday — Daily Checklist</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/checklist.css">
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/particles.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/game.js"></script>
+</head>
+<body data-page="checklist">
+  <div class="particle-layer" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="dashboard.html">DOOMSDAY</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="intro.html?replay=1">Replay Intro</a><a href="index.html">Register</a>
+      <a href="dashboard.html">Dashboard</a><a href="tasks.html">Tasks</a>
+      <a href="checklist.html" aria-current="page">Checklist</a><a href="map.html">World Map</a><a href="levels.html">Levels</a>
+    </nav>
+  </header>
+  <main class="page-shell checklist-shell">
+    <section class="checklist-hero">
+      <div class="checklist-hero-copy">
+        <p class="eyebrow">MISSION CONTROL / FIELD OPERATIONS</p>
+        <h1 id="checklist-day" class="page-title">Daily Checklist</h1>
+        <p id="checklist-date" class="muted"></p>
+      </div>
+      <div class="checklist-hero-stamp" aria-label="Active mission">
+        <span class="checklist-signal" aria-hidden="true"></span>
+        <div><strong>ACTIVE MISSION</strong><span>Complete the brief. Secure the XP.</span></div>
+      </div>
+    </section>
+    <p id="checklist-message" class="notice" role="status"></p>
+    <div class="checklist-layout">
+      <aside class="checklist-rail" aria-label="Mission overview">
+        <section class="checklist-progress-card">
+          <p class="checklist-card-label">LEVEL STATUS</p>
+          <div class="day-heading"><strong>LEVEL XP</strong><strong id="checklist-xp">0 XP · 0%</strong></div>
+          <div class="progress-track"><div id="checklist-progress" class="progress-fill" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div></div>
+          <p class="checklist-rail-note">Your progress is saved as each task is cleared.</p>
+        </section>
+        <section class="checklist-brief-card">
+          <p class="checklist-card-label">FIELD NOTES</p>
+          <h2>Evidence protocol</h2>
+          <ol>
+            <li>Upload a start photo for the task.</li>
+            <li>Upload a finish photo with a readable clock.</li>
+            <li>Both file dates must match the planned date.</li>
+            <li>Pass the study check to unlock completion.</li>
+          </ol>
+        </section>
+      </aside>
+      <section id="checklist-content" class="checklist-workspace">
+        <header class="checklist-section-heading">
+          <div><p class="checklist-card-label">TODAY'S OPERATIONS</p><h2>Mission queue</h2></div>
+          <span class="checklist-queue-badge">15 XP / task</span>
+        </header>
+        <p class="muted checklist-workspace-note">Complete each mission block to earn XP and advance your run.</p>
+        <ul id="today-tasks" class="task-list"></ul>
+        <div id="day-celebration" class="panel hidden">
+          <h2 class="page-title success">Day cleared! ✨</h2>
+          <p>You completed every task for this day. Register the next day's tasks to continue.</p>
+        </div>
+      </section>
+    </div>
+    <section id="game-over" class="panel hidden celebrate checklist-game-over">
+      <p class="eyebrow">RUN ENDED</p>
+      <h2 class="page-title error">Game Over</h2>
+      <p>A scheduled day passed with at least one task unfinished. Restart to clear this level's progress; your player and task plan will stay saved so you can edit it.</p>
+      <button id="restart-game" type="button" class="pixel-btn danger">Restart this level</button>
+    </section>
+    <div class="actions"><a class="pixel-btn secondary" href="dashboard.html">Dashboard</a><a class="pixel-btn secondary" href="levels.html">Level History</a></div>
+  </main>
+  <dialog id="checklist-dialog" class="checklist-dialog" aria-labelledby="checklist-dialog-title" aria-describedby="checklist-dialog-message">
+    <div class="checklist-dialog-inner">
+      <div class="checklist-dialog-mark" aria-hidden="true">!</div>
+      <p class="checklist-card-label">MISSION ALERT / ACTION REQUIRED</p>
+      <h2 id="checklist-dialog-title">Task update</h2>
+      <p id="checklist-dialog-message"></p>
+      <button id="checklist-dialog-close" type="button" class="pixel-btn">Understood</button>
+    </div>
+  </dialog>
+  <footer class="footer">Check each block when you finish it. Your XP saves immediately.</footer>
+</body>
+</html>

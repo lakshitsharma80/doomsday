@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#365b37">
+  <title>Doomsday — Register</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/particles.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/game.js"></script>
+</head>
+<body data-page="register">
+  <div class="particle-layer" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="dashboard.html">DOOMSDAY</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="intro.html?replay=1">Replay Intro</a><a href="index.html" aria-current="page">Register</a>
+      <a href="dashboard.html">Dashboard</a><a href="tasks.html">Tasks</a>
+      <a href="checklist.html">Checklist</a><a href="map.html">World Map</a><a href="levels.html">Levels</a>
+    </nav>
+  </header>
+  <main class="page-shell">
+    <p class="eyebrow">PLAYER SETUP / LEVEL <span id="register-level">1</span></p>
+    <h1 class="page-title">Start your adventure</h1>
+    <p class="lead">Choose your quests for one day at a time. Finish each day's tasks to unlock the next part of your journey.</p>
+    <div id="registration-lock" class="panel hidden">
+      <h2 class="page-title">Your level is in progress</h2>
+      <p>You cannot change your registration after a level starts. Finish the level or restart the current run from the Checklist page to edit your plan.</p>
+      <div class="actions"><a class="pixel-btn" href="dashboard.html">Go to Dashboard</a><a class="pixel-btn secondary" href="checklist.html">Open Checklist</a></div>
+    </div>
+    <form id="register-form" class="panel">
+      <div class="form-grid">
+        <div><label for="player-name">Explorer name</label><input id="player-name" maxlength="40" autocomplete="name" required placeholder="Your name"></div>
+        <div><label for="player-class">Class / grade</label><input id="player-class" maxlength="40" required placeholder="e.g. Class 10"></div>
+      </div>
+      <h2 id="register-day" class="page-title" style="margin-top:1.6rem">Tasks for Day 1 of 7</h2>
+      <p id="register-progress" class="muted" role="status" aria-live="polite"></p>
+      <p class="muted">Set a title, scheduled date, and duration for each task in this day.</p>
+      <div id="register-days"></div>
+      <p id="register-message" role="status" aria-live="polite"></p>
+      <div class="actions"><button class="pixel-btn" type="submit">Save tasks &amp; start Day</button><a class="pixel-btn secondary" href="dashboard.html">Cancel</a></div>
+    </form>
+  </main>
+  <footer class="footer">Your progress is stored on this device in your browser.</footer>
+</body>
+</html>

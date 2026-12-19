@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#365b37">
+  <title>Doomsday — The Adventure Begins</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/particles.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/intro.js"></script>
+</head>
+<body data-page="intro" class="video-mode">
+  <div class="particle-layer" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="intro.html">DOOMSDAY</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="intro.html?replay=1" aria-current="page">Replay Intro</a>
+      <a href="index.html">Register</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="tasks.html">Tasks</a>
+      <a href="checklist.html">Checklist</a>
+      <a href="map.html">World Map</a>
+      <a href="levels.html">Levels</a>
+    </nav>
+  </header>
+  <main class="intro-main">
+    <section id="video-screen" class="fullscreen-intro">
+      <video id="intro-video" autoplay muted playsinline preload="auto" aria-label="Doomsday block-world game intro">
+        <source src="Intro.mp4" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+      <div class="intro-overlay">
+        <p class="eyebrow">A BLOCKLAND ADVENTURE</p>
+      </div>
+    </section>
+
+    <audio id="background-music" src="back.mp3" preload="auto" loop></audio>
+
+    <section class="intro-story hidden" id="story-panel" aria-live="polite">
+      <header class="intro-story-heading">
+        <p class="eyebrow">DOOMSDAY / THE LAST LIGHT</p>
+        <h1 class="page-title">When the world went quiet</h1>
+      </header>
+      <div class="story-world">
+        <div id="story-scene" class="scene sunrise" role="img" aria-label="Pixel-art story scene"></div>
+        <span class="world-caption">A living world, one block at a time</span>
+      </div>
+      <div class="story-copy">
+        <p id="story-chapter" class="story-chapter"></p>
+        <p id="story-text" class="story-text"></p>
+        <div id="story-dots" class="story-dots" aria-label="Story progress"></div>
+        <div class="actions">
+          <button id="next-slide" class="pixel-btn" type="button">Next chapter</button>
+          <button id="skip-intro" class="pixel-btn secondary" type="button">Skip to rules</button>
+          <button id="start-adventure" class="pixel-btn hidden" type="button">Continue</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="rules-panel" class="page-shell narrow panel hidden">
+      <p class="eyebrow">YOUR QUEST, YOUR RULES</p>
+      <h2 class="page-title">How to Play</h2>
+      <p class="lead">Build a reliable study streak. Every block of effort moves you closer to exam day.</p>
+      <div class="grid">
+        <article class="rule-card"><h3>5 biomes to explore</h3><p>Travel through five block-world biomes. Each level is a seven-day quest, and daily task counts grow as you advance.</p></article>
+        <article class="rule-card"><h3>15 XP per task</h3><p>Each checked task awards 10 base XP plus a 5 XP bonus.</p></article>
+        <article class="rule-card"><h3>Finish the day</h3><p>Complete every task in your plan to clear the day and celebrate your progress.</p></article>
+        <article class="rule-card"><h3>Protect your streak</h3><p>A day ends after its latest scheduled task date. If it passes with a task unfinished, the run is over. Clear all seven days to unlock the next level, then register a new plan.</p></article>
+      </div>
+      <div class="panel" style="margin-top:1rem">
+        <strong>XP example: <span id="demo-xp">0</span> / 60 XP</strong>
+        <div class="progress-track" aria-label="Animated XP example"><div id="demo-bar" class="progress-fill"></div></div>
+        <p class="muted">Four tasks completed: 4 × 15 XP = 60 XP. The bar demonstrates steady progress.</p>
+      </div>
+      <div class="actions"><button id="begin-game" type="button" class="pixel-btn">Begin Adventure</button></div>
+    </section>
+  </main>
+  <footer class="footer">Small steps. Strong blocks. One day at a time.</footer>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#365b37">
+  <title>Doomsday — World Map</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/particles.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/game.js"></script>
+</head>
+<body data-page="map">
+  <div class="particle-layer" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="dashboard.html">DOOMSDAY</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="intro.html?replay=1">Replay Intro</a><a href="index.html">Register</a>
+      <a href="dashboard.html">Dashboard</a><a href="tasks.html">Tasks</a>
+      <a href="checklist.html">Checklist</a><a href="map.html" aria-current="page">World Map</a>
+      <a href="levels.html">Levels</a>
+    </nav>
+  </header>
+  <main class="page-shell">
+    <section class="map-hero">
+      <div>
+        <p class="eyebrow">OVERWORLD / ADVENTURE MAP</p>
+        <h1 class="page-title">Explore the blocklands</h1>
+        <p class="lead">Travel from the grassy spawn to the distant peaks. Every real-world quest opens the path to a new biome.</p>
+      </div>
+      <div class="map-briefing">
+        <p class="character-rank">YOUR ADVENTURE</p>
+        <strong id="map-player">Explorer</strong>
+        <div class="briefing-stats"><span id="map-level">Level 1</span><span><b id="map-xp">0</b> XP</span><span><b id="map-cleared">0 / 5</b> secured</span></div>
+      </div>
+    </section>
+    <p id="map-status" class="notice" role="status"></p>
+    <section class="world-map" aria-label="Five-sector campaign map">
+      <article class="realm-card realm-active" data-level="1">
+        <div class="realm-top"><span class="realm-index">01</span><span class="realm-signal" aria-hidden="true"></span></div>
+        <p class="eyebrow">GRASSLAND SPAWN</p><h2>Meadowstead</h2>
+        <p>Start at the village, gather your first supplies, and build a steady routine.</p>
+        <span class="realm-status" role="status">Ready to deploy</span>
+      </article>
+      <article class="realm-card" data-level="2">
+        <div class="realm-top"><span class="realm-index">02</span><span class="realm-signal" aria-hidden="true"></span></div>
+        <p class="eyebrow">DENSE CANOPY</p><h2>Mosswood Forest</h2>
+        <p>Follow the trail through oak groves and find the hidden woodland camp.</p>
+        <span class="realm-status" role="status">Signal locked</span>
+      </article>
+      <article class="realm-card" data-level="3">
+        <div class="realm-top"><span class="realm-index">03</span><span class="realm-signal" aria-hidden="true"></span></div>
+        <p class="eyebrow">UNDERGROUND CAVES</p><h2>Redstone Depths</h2>
+        <p>Dig through the stone, uncover bright ore, and light the way back home.</p>
+        <span class="realm-status" role="status">Signal locked</span>
+      </article>
+      <article class="realm-card" data-level="4">
+        <div class="realm-top"><span class="realm-index">04</span><span class="realm-signal" aria-hidden="true"></span></div>
+        <p class="eyebrow">FROSTBOUND BIOME</p><h2>Snowcap Peaks</h2>
+        <p>Climb the frozen ridges and make camp beneath the northern lights.</p>
+        <span class="realm-status" role="status">Signal locked</span>
+      </article>
+      <article class="realm-card" data-level="5">
+        <div class="realm-top"><span class="realm-index">05</span><span class="realm-signal" aria-hidden="true"></span></div>
+        <p class="eyebrow">THE FAR HORIZON</p><h2>Sunstone Citadel</h2>
+        <p>Reach the final keep and celebrate everything you built along the way.</p>
+        <span class="realm-status" role="status">Signal locked</span>
+      </article>
+    </section>
+    <div class="actions"><a class="pixel-btn" href="checklist.html">Open active quest</a><a class="pixel-btn secondary" href="dashboard.html">Return home</a></div>
+  </main>
+  <footer class="footer">DOOMSDAY BLOCKLAND <span>·</span> Your adventure changes as you progress.</footer>
+</body>
+</html>

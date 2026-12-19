@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#365b37">
+  <title>Doomsday — Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/particles.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/game.js"></script>
+</head>
+<body data-page="tasks">
+  <div class="particle-layer" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="dashboard.html">DOOMSDAY</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="intro.html?replay=1">Replay Intro</a><a href="index.html">Register</a>
+      <a href="dashboard.html">Dashboard</a><a href="tasks.html" aria-current="page">Tasks</a>
+      <a href="checklist.html">Checklist</a><a href="map.html">World Map</a><a href="levels.html">Levels</a>
+    </nav>
+  </header>
+  <main class="page-shell">
+    <p class="eyebrow">MISSION CONTROL / CAMPAIGN PLAN</p>
+    <h1 class="page-title">Your mission briefing</h1>
+    <p id="tasks-message" class="notice" role="status"></p>
+    <div id="all-days"></div>
+    <div class="actions"><a class="pixel-btn" href="checklist.html">Go to Checklist</a><a class="pixel-btn secondary" href="dashboard.html">Dashboard</a></div>
+  </main>
+  <footer class="footer">This page shows your registered days. Use Register to add one day at a time.</footer>
+</body>
+</html>

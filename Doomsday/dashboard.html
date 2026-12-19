@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#365b37">
+  <title>Doomsday — Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/particles.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/game.js"></script>
+</head>
+<body data-page="dashboard">
+  <div class="particle-layer" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="dashboard.html">DOOMSDAY</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="intro.html?replay=1">Replay Intro</a><a href="index.html">Register</a>
+      <a href="dashboard.html" aria-current="page">Dashboard</a><a href="tasks.html">Tasks</a>
+      <a href="checklist.html">Checklist</a><a href="map.html">World Map</a><a href="levels.html">Levels</a>
+    </nav>
+  </header>
+  <main class="page-shell">
+    <section class="dashboard-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">OVERWORLD / PLAYER STATUS</p>
+        <h1 class="page-title">Welcome back, <span id="dashboard-name">Explorer</span></h1>
+        <p class="lead">Gather your supplies, pick a quest, and build your way through the seven-day world.</p>
+        <div class="actions"><a class="pixel-btn" href="checklist.html">Open today's quest</a><a class="pixel-btn secondary" href="map.html">Explore the world</a></div>
+      </div>
+      <div class="character-card">
+        <div class="character-avatar" role="img" aria-label="Pixel-art hero wearing a teal hood and carrying a supply pack">
+          <span class="character-cape"></span><span class="character-pack"></span>
+          <span class="character-hood"><span class="character-face"><i></i><b></b></span></span>
+          <span class="character-armor"></span><span class="character-legs"></span><span class="character-blade"></span>
+        </div>
+        <div><p class="character-rank">BLOCKLAND ADVENTURER</p><p class="character-class" id="dashboard-class">Class</p></div>
+        <span class="character-level">LV <strong id="dashboard-level">1</strong></span>
+      </div>
+    </section>
+    <section class="stats-grid" aria-label="Player statistics">
+      <article class="stat-card"><span class="stat-label">Lifetime XP</span><strong id="dashboard-xp" class="stat-value">0</strong><span class="stat-foot">experience earned</span></article>
+      <article class="stat-card"><span class="stat-label">Days cleared</span><strong id="dashboard-days" class="stat-value">0 / 7</strong><span class="stat-foot">current level</span></article>
+      <article class="stat-card"><span class="stat-label">Current day</span><strong id="dashboard-current-day" class="stat-value">Not started</strong><span class="stat-foot">campaign schedule</span></article>
+      <article class="stat-card"><span class="stat-label">Active level</span><strong id="dashboard-level-stat" class="stat-value">1</strong><span class="stat-foot">of 5 levels</span></article>
+    </section>
+    <section class="panel campaign-panel">
+      <div class="section-heading"><div><p class="eyebrow">CURRENT WORLD / LEVEL PROGRESS</p><h2 class="page-title">Level progress</h2></div><strong id="level-xp" class="xp-total">0 XP</strong></div>
+      <div class="progress-track"><div id="level-progress" class="progress-fill" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div></div>
+      <p id="progress-caption" class="muted">0% of this level's tasks complete</p>
+      <p id="dashboard-status" class="notice" role="status"></p>
+      <div class="actions"><a class="pixel-btn secondary" href="tasks.html">Quest book</a><a class="pixel-btn secondary" href="levels.html">Adventure record</a></div>
+    </section>
+  </main>
+  <footer class="footer">DOOMSDAY BLOCKLAND <span>·</span> Mine your time. Build your future.</footer>
+</body>
+</html>

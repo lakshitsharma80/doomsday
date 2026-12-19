@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#365b37">
+  <title>Doomsday — Level History</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/particles.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/game.js"></script>
+</head>
+<body data-page="levels">
+  <div class="particle-layer" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="dashboard.html">DOOMSDAY</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="intro.html?replay=1">Replay Intro</a><a href="index.html">Register</a>
+      <a href="dashboard.html">Dashboard</a><a href="tasks.html">Tasks</a>
+      <a href="checklist.html">Checklist</a><a href="map.html">World Map</a><a href="levels.html" aria-current="page">Levels</a>
+    </nav>
+  </header>
+  <main class="page-shell">
+    <p class="eyebrow">CAMPAIGN ARCHIVE / VICTORY RECORD</p>
+    <h1 class="page-title">Level History</h1>
+    <section id="level-complete" class="panel hidden celebrate">
+      <p class="eyebrow">CRYSTAL REACHED</p>
+      <h2 class="page-title">Level <span id="completed-level-number"></span> Complete!</h2>
+      <div id="level-complete-copy">
+        <p>You cleared every day and unlocked Level <span id="next-level-number"></span>. Head to Register to build the next seven-day plan.</p>
+        <a class="pixel-btn" href="index.html">Register for next level</a>
+      </div>
+      <p>Level XP: <strong id="completed-level-xp" class="success"></strong> · Finished: <strong id="completed-level-date"></strong></p>
+      <div id="game-victory-message" class="hidden victory-message" aria-live="polite">
+        <div class="diamond-stage" aria-hidden="true"><span class="reward-diamond"></span></div>
+        <p class="eyebrow">ALL 5 LEVELS COMPLETE</p>
+        <h2 class="page-title">Legendary victory!</h2>
+        <p>You conquered every level. Your final reward is ready!</p>
+        <p class="diamond-value">🎉 <strong id="diamond-reward"></strong> 🎉</p>
+        <p class="muted">Your credits are an in-game reward.</p>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Level</th><th>XP earned</th><th>Completion date</th></tr></thead>
+          <tbody id="history-rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <div class="actions"><a class="pixel-btn secondary" href="dashboard.html">Dashboard</a><a class="pixel-btn" href="index.html">Register</a></div>
+  </main>
+  <footer class="footer">Every finished level is kept in this browser.</footer>
+</body>
+</html>
